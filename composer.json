@@ -1,0 +1,30 @@
+{
+  "name": "cube-php/frankenphp",
+  "description": "Franken PHP support for cube",
+  "version": "0.0.2",
+  "type": "library",
+  "autoload": {
+    "psr-4": {
+      "Cube\\Packages\\Frankenphp\\": "src/"
+    },
+    "files": [
+      "src/helpers/runtime.php",
+      "src/functions/ide.php"
+    ]
+  },
+  "authors": [
+    {
+      "name": "Brainex"
+    }
+  ],
+  "require": {
+    "cube-php/core": "^0.1.35"
+  },
+  "extra": {
+    "commands": [
+      "Cube\\Packages\\Frankenphp\\Commands\\ServerCommand",
+      "Cube\\Packages\\Frankenphp\\Commands\\SetupCommand"
+    ],
+    "events": []
+  }
+}
