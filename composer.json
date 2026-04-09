@@ -17,14 +17,14 @@
       "name": "Brainex"
     }
   ],
-  "require": {
-    "cube-php/core": "^0.1.35"
-  },
   "extra": {
     "commands": [
       "Cube\\Packages\\Frankenphp\\Commands\\ServerCommand",
       "Cube\\Packages\\Frankenphp\\Commands\\SetupCommand"
     ],
     "events": []
+  },
+  "require": {
+    "cube-php/core": "^0.2.0"
   }
 }
