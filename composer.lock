@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "487ba354c34315e408efd29b2ddc2c0f",
+    "content-hash": "efd4f12b1a9cf4685704e5afcced7a91",
     "packages": [
         {
             "name": "cube-php/core",
