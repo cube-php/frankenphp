@@ -1,7 +1,7 @@
 {
   "name": "cube-php/frankenphp",
   "description": "Franken PHP support for cube",
-  "version": "0.0.2",
+  "version": "0.2.0",
   "type": "library",
   "autoload": {
     "psr-4": {
@@ -25,6 +25,6 @@
     "events": []
   },
   "require": {
-    "cube-php/core": "^0.3.0"
+    "cube-php/core": "^0.2.0"
   }
 }
