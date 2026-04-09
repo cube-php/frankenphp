@@ -5,27 +5,31 @@ namespace Cube\Packages\Frankenphp\Commands;
 use Cube\App\App;
 use Cube\App\Directory;
 use Cube\Commands\BaseCommand;
+use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Process\Process;
 
+#[AsCommand(
+    name: 'frankenphp:serve',
+    description: 'Start up frankenphp server',
+    help: 'This command starts up a frankenphp server'
+)]
 class ServerCommand extends BaseCommand
 {
     protected static $defaultName = 'frankenphp:serve';
 
-    public function configure()
+    public function configure(): void
     {
         $this
-            ->setDescription('Start up swoole server')
-            ->setHelp('This command starts up a swoole server')
             ->addOption('port', 'p', InputOption::VALUE_OPTIONAL, 'Port', '8081')
             ->addOption('worker', 'w', InputOption::VALUE_NONE, 'Start in development mode')
             ->addOption('public', 'g', InputOption::VALUE_NONE, 'Public mode')
             ->addOption('no-watcher', 'e', InputOption::VALUE_NONE, 'No watcher mode');
     }
 
-    public function execute(InputInterface $input, OutputInterface $output)
+    public function execute(InputInterface $input, OutputInterface $output): int
     {
         $host = env('FRANKENPHP_HOST', '127.0.0.1');
 

@@ -3,22 +3,19 @@
 namespace Cube\Packages\Frankenphp\Commands;
 
 use Cube\Commands\BaseCommand;
+use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Output\OutputInterface;
 
+#[AsCommand(
+    name: 'frankenphp:setup',
+    description: 'Setup frankenphp config',
+    help: 'This command helps setup frankenphp config file'
+)]
 class SetupCommand extends BaseCommand
 {
 
-    protected static $defaultName = 'frankenphp:setup';
-
-    public function configure()
-    {
-        $this
-            ->setDescription('Setup swoole config')
-            ->setHelp('This command helps setup swoole config file');
-    }
-
-    public function execute(InputInterface $input, OutputInterface $output)
+    public function execute(InputInterface $input, OutputInterface $output): int
     {
         $output->writeln('<info>Frankenphp setup complete!</info>');
         return BaseCommand::SUCCESS;
